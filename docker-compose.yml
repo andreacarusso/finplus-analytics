@@ -5,3 +5,5 @@ services:
       - "8888:8888"
     volumes:
       - ./:/home/jovyan/work
+    environment:
+      - PYTHONPATH=/usr/local/spark/python:/usr/local/spark/python/lib/py4j-0.10.9.7-src.zip
