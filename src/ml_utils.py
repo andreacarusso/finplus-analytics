@@ -19,7 +19,7 @@ from sklearn.metrics import roc_auc_score, average_precision_score
 
 # ------------------------------------------------------------------ rutas
 BASE = os.environ.get("FINPLUS_BASE", "/home/jovyan/work")
-GOLD_PATH = f"{BASE}/data/processed/gold/clientes_gold.parquet"
+GOLD_PATH = "/home/jovyan/work/data/processed/gold/clientes_gold"
 SPLIT_PATH = f"{BASE}/data/processed/ml/train_ids.parquet"
 REPORTS = f"{BASE}/reports"
 TABLEAU = f"{BASE}/data/processed/tableau"
