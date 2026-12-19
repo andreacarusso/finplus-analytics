@@ -22,9 +22,9 @@ ETAPAS = [
     "01_ingesta_bronze.ipynb",
     "02_calidad_silver.ipynb",
     "03_integracion_gold.ipynb",
-    # "04_eda_kpis.ipynb",
-    # "05_ml_baselines.ipynb",
-    # "06_ml_experimentos.ipynb",
+    "04_eda_kpis.ipynb",
+    "05_ml_baselines.ipynb",
+    "06_ml_experimentos.ipynb",
 ]
 
 

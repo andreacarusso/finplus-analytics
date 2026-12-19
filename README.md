@@ -68,12 +68,14 @@ El script ejecuta los notebooks en orden, guarda sus salidas y se detiene si alg
 
 | Orden | Notebook | Tiempo aproximado |
 |---|---|---|
-| 1 | `01_ingesta_bronze.ipynb` | ~40 s |
-| 2 | `02_calidad_silver.ipynb` | ~2,5 min |
-| 3 | `03_integracion_gold.ipynb` | ~1,5 min |
-| 4 | `04_eda_kpis.ipynb` | |
-| 5 | `05_ml_baselines.ipynb` | |
-| 6 | `06_ml_experimentos.ipynb` | |
+| 1 | `01_ingesta_bronze.ipynb` | ~50 s |
+| 2 | `02_calidad_silver.ipynb` | ~174 s |
+| 3 | `03_integracion_gold.ipynb` | ~112 s |
+| 4 | `04_eda_kpis.ipynb` | ~161 s  |
+| 5 | `05_ml_baselines.ipynb` | ~56 s |
+| 6 | `06_ml_experimentos.ipynb` | ~38 min |
+
+**Total: ~48 min** (el notebook 06 entrena 8 modelos con validación cruzada).
 
 > Los notebooks deben ejecutarse **en orden**: cada uno lee lo que guarda el anterior.
 
