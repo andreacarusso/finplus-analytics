@@ -79,6 +79,8 @@ El script ejecuta los notebooks en orden, guarda sus salidas y se detiene si alg
 
 > Los notebooks deben ejecutarse **en orden**: cada uno lee lo que guarda el anterior.
 
+> Las métricas de `reports/` son las de la ejecución final del 20 de diciembre. Si se vuelve a ejecutar en otro equipo, la partición train/test (semilla 42) puede variar ligeramente según los núcleos del equipo y las métricas pueden cambiar dentro de sus intervalos de confianza. El KPI 6 del notebook 04 lee `reports/metricas_ml.csv`, que genera el notebook 06 y ya está incluido en el repositorio.
+
 ### 2.5 Abrir el dashboard
 Abre `dashboard/finplus.twbx` con Tableau. Si no tienes Tableau, la exportación está en `dashboard/finplus_dashboard.pdf`.
 
@@ -154,4 +156,4 @@ finplus-analytics/
 
 ---
 
-*Los datos de FinPlus están seudonimizados. No se ha intentado identificar a ninguna persona ni se publican datos fuera de este repositorio privado.*
+*Los datos de FinPlus están seudonimizados. No se ha intentado identificar a ninguna persona ni se publican datos fuera de este repositorio.*
