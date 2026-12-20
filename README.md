@@ -41,7 +41,7 @@ cd finplus-analytics
 ```
 
 ### 2.2 Copiar los datos
-Los datos **no están en el repositorio** (son datos de FinPlus y superan el límite de tamaño de GitHub). Copia estos tres ficheros, del ZIP *DATA - FinPlus Analytics Challenge*, en la carpeta `data/raw/`:
+Los datos **no están en el repositorio** (son datos de FinPlus y superan el límite de tamaño de GitHub). Crea la carpeta `data/raw/` dentro del proyecto (no existe al clonar, porque `data/` no se sube a GitHub) y copia en ella estos tres ficheros del ZIP *DATA - FinPlus Analytics Challenge*:
 
 ```
 data/raw/CLIENTS.csv
