@@ -1,6 +1,6 @@
 # Diseño del experimento de Machine Learning (M1)
 
-Autora: Anastasia Laguera · Checkpoint CP5 · Notebooks: `05_ml_baselines.ipynb`, `06_ml_experimentos.ipynb` · Código común: `src/ml_utils.py`
+· Checkpoint CP5 · Notebooks: `05_ml_baselines.ipynb`, `06_ml_experimentos.ipynb` · Código común: `src/ml_utils.py`
 
 ## 1. Formulación
 
@@ -57,7 +57,7 @@ Autora: Anastasia Laguera · Checkpoint CP5 · Notebooks: `05_ml_baselines.ipynb
 | Regresión logística (L2) | Modelo lineal interpretable, referencia estándar en riesgo de crédito; sus coeficientes se pueden explicar a negocio |
 | Gradient Boosted Trees (Spark MLlib) | Captura no linealidades e interacciones en datos tabulares sin mucho preprocesado |
 
-*(Añadir aquí la referencia de MLpedia que respalde ambas elecciones, como pide el enunciado.)*
+Ambas elecciones se contrastaron con MLpedia (https://jorge-fresco-ai.github.io/mlpedia/): la ficha «Regresión Logística» (familia Lineales) la recomienda como baseline fuerte, interpretable y probabilístico con regularización integrada, y la ficha «Gradient Boosting Classifier» (familia Boosting) la recomienda para clasificación tabular con relaciones complejas, con validación cruzada para controlar el sobreajuste. En Spark se usa su equivalente, GBTClassifier.
 
 Cuadrícula: 2 modelos × 4 conjuntos de variables = 8 experimentos.
 
