@@ -252,7 +252,7 @@ Nivel de cliente (`CLIENT_ID`), considerando los resultados obtenidos sobre el c
 
 **Resultado obtenido**
 
-El modelo `LR_card` alcanza una captura del **28,65 %** de los clientes incumplidores al revisar únicamente el 10 % de los clientes con mayor riesgo estimado.
+El modelo `LR_card` alcanza una captura del **28,76 %** de los clientes incumplidores al revisar únicamente el 10 % de los clientes con mayor riesgo estimado.
 
 **Utilidad para el negocio**
 
@@ -282,9 +282,9 @@ Asimismo, los indicadores relacionados con el modelo predictivo se evalúan sobr
 
 Para valorar la incertidumbre de las métricas del modelo se han calculado intervalos de confianza mediante bootstrap, con un nivel de confianza del 95 %. Los resultados obtenidos para `LR_card` son:
 
-- PR-AUC: 20,78 % (IC 95 %: 19,57–22,28 %).
-- ROC-AUC: 72,73 % (IC 95 %: 71,76–73,77 %).
-- Recall Top 10 %: 28,65 % (IC 95 %: 27,25–30,43 %).
+- PR-AUC: 20,83 % (IC 95 %: 19,59–22,23 %).
+- ROC-AUC: 73,07 % (IC 95 %: 72,06–74,11 %).
+- Recall Top 10 %: 28,76 % (IC 95 %: 27,32–30,42 %).
 
 Estos intervalos permiten reflejar la variabilidad de las estimaciones y aportan información adicional sobre la fiabilidad de los resultados del modelo.
 
